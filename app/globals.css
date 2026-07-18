@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f7f7f4;
+  color: #14171a;
+}
+
+/* Sprocket holes (lỗ tua phim) — chi tiết chữ ký lặp lại ở viền trên/dưới
+   của thẻ kết quả, gợi liên tưởng đến cuộn phim video. */
+.sprocket-edge {
+  background-image: radial-gradient(circle, #e4e4df 2.5px, transparent 2.6px);
+  background-size: 18px 100%;
+  background-repeat: repeat-x;
+  background-position: center;
+  height: 10px;
+}
+
+/* Thanh dán URL: có vạch chia nhỏ ở dưới giống thước đo tua video. */
+.tape-ruler {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #e4e4df,
+    #e4e4df 1px,
+    transparent 1px,
+    transparent 10px
+  );
+  height: 6px;
+}
